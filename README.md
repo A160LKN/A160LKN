@@ -4,7 +4,7 @@ QA-инженер: тестирование, разработка програм
 У каждого проекта здесь свой набор тестов, CI-пайплайн и тестовая документация.
 Астана, Казахстан.
 
-[aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/) · [English version](README.md)
+[aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/) · **Русский** · [English](README.en.md)
 
 ---
 

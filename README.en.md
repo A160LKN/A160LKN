@@ -4,7 +4,7 @@ QA engineer working across testing, software development, test automation and da
 Every project here ships with its own test suite, CI pipeline and test documentation.
 Astana, Kazakhstan.
 
-[aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/) · [Русская версия](README.ru.md)
+[aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/) · [Русский](README.md) · **English**
 
 ---
 
