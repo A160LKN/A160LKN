@@ -1,6 +1,6 @@
 # Aibol Kazbayev
 
-QA engineer building and testing full-stack software: web, mobile, backend, microservices and games.
+QA engineer working across testing, software development, test automation and data checks: web, mobile, backend, microservices and games.
 Every project here ships with its own test suite, CI pipeline and test documentation.
 Astana, Kazakhstan.
 
@@ -12,6 +12,7 @@ Astana, Kazakhstan.
 
 - **Test automation** — UI (Selenium, Playwright, Appium), API (requests, Pydantic, Postman/Newman), contract tests (OpenAPI, buf), Allure reporting in GitHub Actions.
 - **Backend quality** — testing against real PostgreSQL: transactions, concurrent requests, race conditions, mocked payment gateways, k6 load tests.
+- **Data and analytics** — SQL checks for data defects (duplicates, orphaned records, zero prices); reconciling stock and balances after load tests, which caught a stock race in shop-api; a sales summary API with an admin dashboard; Prometheus and Grafana metrics.
 - **Distributed systems** — gRPC, Kafka redelivery and idempotency, transactional outbox, chaos tests, Kubernetes (kind).
 - **Security and accessibility** — rate limiting, IDOR and token tampering, OWASP ZAP, CodeQL, axe, Lighthouse.
 - **Game QA** — test plans, checklists and bug reports with root cause; E2E tests of a canvas game through a dedicated test API.
@@ -54,7 +55,7 @@ Astana, Kazakhstan.
 
 **Quality & security** CodeQL · OWASP ZAP · axe · Lighthouse · Dependabot · pip-audit · npm audit · govulncheck
 
-**Backend** Python · FastAPI · Node.js · Go · PostgreSQL · Kafka · gRPC · Docker · Kubernetes · Prometheus
+**Backend & data** Python · FastAPI · Node.js · Go · SQL · PostgreSQL · Kafka · gRPC · Docker · Kubernetes · Prometheus · Grafana
 
 **Frontend** TypeScript · React · Vite · Phaser · HTML/CSS
 
