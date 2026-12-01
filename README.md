@@ -1,62 +1,62 @@
-# Aibol Kazbayev
+# Айбол Казбаев
 
-QA engineer working across testing, software development, test automation and data checks: web, mobile, backend, microservices and games.
-Every project here ships with its own test suite, CI pipeline and test documentation.
-Astana, Kazakhstan.
+QA-инженер: тестирование, разработка программного обеспечения, автоматизация тестирования и проверка данных — веб, мобильные приложения, бэкенд, микросервисы и игры.
+У каждого проекта здесь свой набор тестов, CI-пайплайн и тестовая документация.
+Астана, Казахстан.
 
-[aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/) · [Русская версия](README.ru.md)
+[aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/) · [English version](README.md)
 
 ---
 
-## Focus
+## Направления
 
-- **Test automation** — UI (Selenium, Playwright, Appium), API (requests, Pydantic, Postman/Newman), contract tests (OpenAPI, buf), Allure reporting in GitHub Actions.
-- **Backend quality** — testing against real PostgreSQL: transactions, concurrent requests, race conditions, mocked payment gateways, k6 load tests.
-- **Data and analytics** — SQL checks for data defects (duplicates, orphaned records, zero prices); reconciling stock and balances after load tests, which caught a stock race in shop-api; a sales summary API with an admin dashboard; Prometheus and Grafana metrics.
-- **Distributed systems** — gRPC, Kafka redelivery and idempotency, transactional outbox, chaos tests, Kubernetes (kind).
-- **Security and accessibility** — rate limiting, IDOR and token tampering, OWASP ZAP, CodeQL, axe, Lighthouse.
-- **Game QA** — test plans, checklists and bug reports with root cause; E2E tests of a canvas game through a dedicated test API.
-- **AI evaluation** — hallucination, prompt-injection and stability scenarios with a release quality gate.
+- **Автоматизация тестирования** — UI (Selenium, Playwright, Appium), API (requests, Pydantic, Postman/Newman), контрактные тесты (OpenAPI, buf), отчёты Allure в GitHub Actions.
+- **Качество бэкенда** — тестирование на настоящем PostgreSQL: транзакции, одновременные запросы, состояния гонки, моки платёжных шлюзов, нагрузочные тесты k6.
+- **Данные и аналитика** — SQL-проверки данных на дефекты (дубли, записи без связей, нулевые цены); сверка склада и балансов после нагрузочных тестов, которая нашла гонку на складе в shop-api; API сводки продаж с дашбордом в админке; метрики Prometheus и Grafana.
+- **Распределённые системы** — gRPC, повторная доставка и идемпотентность в Kafka, transactional outbox, хаос-тесты, Kubernetes (kind).
+- **Безопасность и доступность** — лимиты попыток, IDOR и подделка токенов, OWASP ZAP, CodeQL, axe, Lighthouse.
+- **Тестирование игр** — тест-планы, чек-листы и баг-репорты с причиной дефекта; E2E-тесты canvas-игры через специальный тестовый API.
+- **Оценка AI** — сценарии на галлюцинации, prompt injection и стабильность ответов с quality gate перед релизом.
 
-## Selected work
+## Избранные проекты
 
-| Project | Summary | Stack |
+| Проект | Описание | Стек |
 | --- | --- | --- |
-| [**aqsha**](https://github.com/A160LKN/aqsha) | Payment microservices that prove a transfer is applied exactly once — under duplicate events, crashes and concurrent requests. Outbox, DLQ, chaos test, k6 over gRPC. | Go · gRPC · Kafka · PostgreSQL · Kubernetes |
-| [**birge**](https://github.com/A160LKN/birge) | Real-time team board: WebSocket updates, LISTEN/NOTIFY fan-out, a job queue on `FOR UPDATE SKIP LOCKED`, optimistic locking. E2E in two browsers at once. [Live demo](https://birge-seven.vercel.app) | FastAPI · PostgreSQL · React · TypeScript |
-| [**shop-api**](https://github.com/A160LKN/shop-api) · [**shop-web**](https://github.com/A160LKN/shop-web) | E-commerce backend and storefront with admin. Oversell protection under concurrency, payment-gateway mock, OpenAPI-generated client types checked against the live API in CI. [Live demo](https://shop-web-azure.vercel.app) | FastAPI · PostgreSQL · React · k6 |
-| [**kassa-api**](https://github.com/A160LKN/kassa-api) | Ticketing API: seat holds that rule out double sales at the database level, Idempotency-Key orders, HMAC-signed payment webhooks, property-based tests. [API docs](https://kassa-api-419n.onrender.com/docs) | Node.js · Fastify · Drizzle · Zod |
-| [**duken-mobile**](https://github.com/A160LKN/duken-mobile) | Native Android client for shop-api and the mobile QA around it: rotation, process death, network loss during payment, permissions, TalkBack. | Kotlin · Compose · Appium · Maestro |
-| [**ashen-lantern**](https://github.com/A160LKN/ashen-lantern) | Browser action-RPG with a full QA cycle: test plan, test cases, bug reports, JSON Schema for saves, Playwright E2E in Chromium and Firefox. [Play](https://a160lkn.github.io/ashen-lantern/) | Phaser 3 · TypeScript · Vitest · Playwright |
-| [**ai-eval-kit**](https://github.com/A160LKN/ai-eval-kit) | Evaluation scenarios for a marketplace assistant: invented prices, prompt injection, incomplete data; version comparison and a quality gate. | Python · pytest |
+| [**aqsha**](https://github.com/A160LKN/aqsha) | Платёжные микросервисы, которые доказывают, что перевод проводится ровно один раз — при дублях событий, падениях и одновременных запросах. Outbox, DLQ, хаос-тест, k6 по gRPC. | Go · gRPC · Kafka · PostgreSQL · Kubernetes |
+| [**birge**](https://github.com/A160LKN/birge) | Доска задач в реальном времени: обновления по WebSocket, рассылка через LISTEN/NOTIFY, очередь задач на `FOR UPDATE SKIP LOCKED`, оптимистическая блокировка. E2E сразу в двух браузерах. [Демо](https://birge-seven.vercel.app) | FastAPI · PostgreSQL · React · TypeScript |
+| [**shop-api**](https://github.com/A160LKN/shop-api) · [**shop-web**](https://github.com/A160LKN/shop-web) | Бэкенд и витрина интернет-магазина с админкой. Защита от продажи сверх остатка при одновременных заказах, мок платёжного шлюза, типы клиента из OpenAPI сверяются с работающим API в CI. [Демо](https://shop-web-azure.vercel.app) | FastAPI · PostgreSQL · React · k6 |
+| [**kassa-api**](https://github.com/A160LKN/kassa-api) | API продажи билетов: бронь мест, исключающая двойную продажу на уровне базы данных, заказы с Idempotency-Key, платёжные вебхуки с подписью HMAC, property-based тесты. [Документация API](https://kassa-api-419n.onrender.com/docs) | Node.js · Fastify · Drizzle · Zod |
+| [**duken-mobile**](https://github.com/A160LKN/duken-mobile) | Нативный Android-клиент для shop-api и мобильный QA к нему: поворот экрана, гибель процесса, обрыв сети во время оплаты, разрешения, TalkBack. | Kotlin · Compose · Appium · Maestro |
+| [**ashen-lantern**](https://github.com/A160LKN/ashen-lantern) | Браузерная action-RPG с полным QA-циклом: тест-план, тест-кейсы, баг-репорты, JSON Schema для сохранений, E2E на Playwright в Chromium и Firefox. [Играть](https://a160lkn.github.io/ashen-lantern/) | Phaser 3 · TypeScript · Vitest · Playwright |
+| [**ai-eval-kit**](https://github.com/A160LKN/ai-eval-kit) | Проверочные сценарии для ассистента маркетплейса: выдуманные цены, prompt injection, неполные данные; сравнение версий и quality gate. | Python · pytest |
 
-## Test automation
+## Автоматизация тестирования
 
-| Project | Summary |
+| Проект | Описание |
 | --- | --- |
-| [booker-api-tests](https://github.com/A160LKN/booker-api-tests) | REST API tests for a public booking service: CRUD, token auth, Pydantic contracts, Postman/Newman in CI. [Allure report](https://a160lkn.github.io/booker-api-tests/) |
-| [taskflow-autotests](https://github.com/A160LKN/taskflow-autotests) | Selenium + pytest UI suite with Page Object for [TaskFlow](https://github.com/A160LKN/TaskFlow). [Allure report](https://a160lkn.github.io/taskflow-autotests/) |
-| [saucedemo-autotests-java](https://github.com/A160LKN/saucedemo-autotests-java) · [python](https://github.com/A160LKN/saucedemo-autotests-python) | The same UI suite in two languages: JUnit 5 and pytest, Allure with a screenshot on failure. |
+| [booker-api-tests](https://github.com/A160LKN/booker-api-tests) | Тесты REST API публичного сервиса бронирования: CRUD, авторизация по токену, контракты на Pydantic, Postman/Newman в CI. [Allure-отчёт](https://a160lkn.github.io/booker-api-tests/) |
+| [taskflow-autotests](https://github.com/A160LKN/taskflow-autotests) | UI-тесты на Selenium и pytest с Page Object для [TaskFlow](https://github.com/A160LKN/TaskFlow). [Allure-отчёт](https://a160lkn.github.io/taskflow-autotests/) |
+| [saucedemo-autotests-java](https://github.com/A160LKN/saucedemo-autotests-java) · [python](https://github.com/A160LKN/saucedemo-autotests-python) | Один набор UI-тестов на двух языках: JUnit 5 и pytest, Allure со скриншотом при падении. |
 
-## Applications and practice
+## Приложения и практика
 
-| Project | Summary |
+| Проект | Описание |
 | --- | --- |
-| kanFlow | Local-first personal finance PWA: accounts, budgets, savings goals and analytics; works offline, optional cross-device sync; Russian, Kazakh and English. 87 unit and 34 E2E tests, WCAG 2.2 AA checks with axe. Code is private. |
-| [kvalimetr](https://github.com/A160LKN/kvalimetr) | Single-file exam trainer: 700+ questions, part of them generated deterministically from algorithms and SQL logic; question-bank validation in CI. [Demo](https://a160lkn.github.io/kvalimetr/) |
-| [TaskFlow](https://github.com/A160LKN/TaskFlow) | Vanilla JS task tracker built as a test target, with `data-testid` hooks. [Demo](https://a160lkn.github.io/TaskFlow/) |
-| [sql-trainer](https://github.com/A160LKN/sql-trainer) | 15 SQL exercises for testers with automatic checking. |
+| kanFlow | PWA для учёта личных финансов, данные хранятся на устройстве: счета, бюджеты, цели накоплений и аналитика; работает без интернета, синхронизация между устройствами по желанию; русский, казахский и английский. 87 юнит- и 34 E2E-теста, проверка доступности WCAG 2.2 AA через axe. Код закрыт. |
+| [kvalimetr](https://github.com/A160LKN/kvalimetr) | Тренажёр экзаменов в одном файле: более 700 вопросов, часть из них детерминированно генерируется из алгоритмов и SQL-логики; проверка базы вопросов в CI. [Демо](https://a160lkn.github.io/kvalimetr/) |
+| [TaskFlow](https://github.com/A160LKN/TaskFlow) | Трекер задач на чистом JavaScript, сделанный как объект для автотестов, с атрибутами `data-testid`. [Демо](https://a160lkn.github.io/TaskFlow/) |
+| [sql-trainer](https://github.com/A160LKN/sql-trainer) | 15 задач по SQL для тестировщиков с автоматической проверкой. |
 
-**kan** — a language-learning platform (FastAPI, React) rebuilt from my diploma project; the code is private ahead of a commercial launch. [Live](https://kan-self.vercel.app)
+**kan** — платформа для изучения языков (FastAPI, React), заново собранная из моего дипломного проекта; код закрыт до коммерческого запуска. [Онлайн](https://kan-self.vercel.app)
 
-## Toolbox
+## Инструменты
 
-**Testing** pytest · Playwright · Selenium · Appium · Vitest · Testify · JUnit 5 · k6 · Postman · Allure · JSON Schema
+**Тестирование** pytest · Playwright · Selenium · Appium · Vitest · Testify · JUnit 5 · k6 · Postman · Allure · JSON Schema
 
-**Quality & security** CodeQL · OWASP ZAP · axe · Lighthouse · Dependabot · pip-audit · npm audit · govulncheck
+**Качество и безопасность** CodeQL · OWASP ZAP · axe · Lighthouse · Dependabot · pip-audit · npm audit · govulncheck
 
-**Backend & data** Python · FastAPI · Node.js · Go · SQL · PostgreSQL · Kafka · gRPC · Docker · Kubernetes · Prometheus · Grafana
+**Бэкенд и данные** Python · FastAPI · Node.js · Go · SQL · PostgreSQL · Kafka · gRPC · Docker · Kubernetes · Prometheus · Grafana
 
-**Frontend** TypeScript · React · Vite · Phaser · HTML/CSS
+**Фронтенд** TypeScript · React · Vite · Phaser · HTML/CSS
 
-**Process** Jira · Confluence · Git · GitHub Actions · Linux
+**Процессы** Jira · Confluence · Git · GitHub Actions · Linux
