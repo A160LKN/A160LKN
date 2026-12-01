@@ -2,9 +2,8 @@
 
 QA engineer working across testing, software development, test automation and data checks: web, mobile, backend, microservices and games.
 Every project here ships with its own test suite, CI pipeline and test documentation.
-Astana, Kazakhstan.
 
-[aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/) · [Русский](README.md) · **English**
+[aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/) · [RU](README.md)
 
 ---
 
@@ -13,9 +12,11 @@ Astana, Kazakhstan.
 - **Test automation** — UI (Selenium, Playwright, Appium), API (requests, Pydantic, Postman/Newman), contract tests (OpenAPI, buf), Allure reporting in GitHub Actions.
 - **Backend quality** — testing against real PostgreSQL: transactions, concurrent requests, race conditions, mocked payment gateways, k6 load tests.
 - **Data and analytics** — SQL checks for data defects (duplicates, orphaned records, zero prices); reconciling stock and balances after load tests, which caught a stock race in shop-api; a sales summary API with an admin dashboard; Prometheus and Grafana metrics.
+- **Mobile testing** — Android: Appium (UiAutomator2) E2E and Maestro smoke tests in CI on an emulator; screen rotation, process death, network loss during payment, Android 13+ permissions, TalkBack and large fonts.
 - **Distributed systems** — gRPC, Kafka redelivery and idempotency, transactional outbox, chaos tests, Kubernetes (kind).
 - **Security and accessibility** — rate limiting, IDOR and token tampering, OWASP ZAP, CodeQL, axe, Lighthouse.
 - **Game QA** — test plans, checklists and bug reports with root cause; E2E tests of a canvas game through a dedicated test API.
+- **Development** — frontend: React and TypeScript SPAs (Vite, TanStack Query, React Router, Tailwind CSS), an OpenAPI-typed client, a PWA synced through Supabase, a Phaser browser game, responsive and accessible UI; an Android client in Kotlin and Jetpack Compose; backends in FastAPI, Fastify and Go — the same projects I test.
 - **AI evaluation** — hallucination, prompt-injection and stability scenarios with a release quality gate.
 
 ## Selected work
@@ -42,21 +43,22 @@ Astana, Kazakhstan.
 
 | Project | Summary |
 | --- | --- |
-| kanFlow | Personal finance app (PWA): accounts, budgets, recurring payments, savings goals and analytics; data on the server with real-time sync across devices, owner-only sign-in. React, Supabase (Postgres + RLS), Vercel. 85 unit and 35 E2E tests, WCAG 2.2 AA checks with axe. Code is private. [Open](https://kanflow-app.vercel.app) |
+| [kanFlow](https://kanflow-app.vercel.app) | Personal finance app (PWA): accounts and transfers between them, transaction history, budgets, recurring payments, savings goals, a monthly report and analytics with recommendations drawn from actual data; real-time sync across devices, owner-only sign-in. React, TypeScript, Supabase (Postgres + RLS), Vercel. 90 unit and 40 E2E tests, WCAG 2.2 AA checks with axe. Code is private. |
+| [kan](https://kan-self.vercel.app) | English learning in Russian and Kazakh as a game — my diploma project rebuilt from scratch: levels A1–B2, 8 exercise types, IELTS preparation (mock exams, Writing scoring), a teacher dashboard, installable on phones (PWA). FastAPI, React, PostgreSQL. Code is private ahead of a commercial launch. |
 | [kvalimetr](https://github.com/A160LKN/kvalimetr) | Single-file exam trainer: 700+ questions, part of them generated deterministically from algorithms and SQL logic; question-bank validation in CI. [Demo](https://a160lkn.github.io/kvalimetr/) |
 | [TaskFlow](https://github.com/A160LKN/TaskFlow) | Vanilla JS task tracker built as a test target, with `data-testid` hooks. [Demo](https://a160lkn.github.io/TaskFlow/) |
 | [sql-trainer](https://github.com/A160LKN/sql-trainer) | 15 SQL exercises for testers with automatic checking. |
 
-**kan** — a language-learning platform (FastAPI, React) rebuilt from my diploma project; the code is private ahead of a commercial launch. [Live](https://kan-self.vercel.app)
-
 ## Toolbox
 
-**Testing** pytest · Playwright · Selenium · Appium · Vitest · Testify · JUnit 5 · k6 · Postman · Allure · JSON Schema
+**Testing:** pytest · Playwright · Selenium · Appium · Maestro · Vitest · Testing Library · MSW · Testify · JUnit 5 · fast-check · k6 · Postman/Newman · Allure · JSON Schema
 
-**Quality & security** CodeQL · OWASP ZAP · axe · Lighthouse · Dependabot · pip-audit · npm audit · govulncheck
+**Quality & security:** CodeQL · OWASP ZAP · axe · Lighthouse · Dependabot · pip-audit · npm audit · govulncheck
 
-**Backend & data** Python · FastAPI · Node.js · Go · SQL · PostgreSQL · Kafka · gRPC · Docker · Kubernetes · Prometheus · Grafana
+**Backend & data:** Python · FastAPI · Pydantic · Node.js · Fastify · Drizzle · Zod · Go · SQL · PostgreSQL · Kafka · gRPC · Docker · Kubernetes · Prometheus · Grafana
 
-**Frontend** TypeScript · React · Vite · Phaser · HTML/CSS
+**Frontend:** TypeScript · React · Vite · TanStack Query · React Router · Tailwind CSS · Phaser · PWA · HTML/CSS
 
-**Process** Jira · Confluence · Git · GitHub Actions · Linux
+**Mobile development:** Kotlin · Jetpack Compose · Android SDK
+
+**Process & infrastructure:** Jira · Confluence · Git · GitHub Actions · Linux · Supabase · Vercel · Render
