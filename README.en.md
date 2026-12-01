@@ -42,7 +42,7 @@ Astana, Kazakhstan.
 
 | Project | Summary |
 | --- | --- |
-| kanFlow | Local-first personal finance PWA: accounts, budgets, savings goals and analytics; works offline, optional cross-device sync; Russian, Kazakh and English. 87 unit and 34 E2E tests, WCAG 2.2 AA checks with axe. Code is private. |
+| kanFlow | Personal finance app (PWA): accounts, budgets, recurring payments, savings goals and analytics; data on the server with real-time sync across devices, owner-only sign-in. React, Supabase (Postgres + RLS), Vercel. 85 unit and 35 E2E tests, WCAG 2.2 AA checks with axe. Code is private. [Open](https://kanflow-app.vercel.app) |
 | [kvalimetr](https://github.com/A160LKN/kvalimetr) | Single-file exam trainer: 700+ questions, part of them generated deterministically from algorithms and SQL logic; question-bank validation in CI. [Demo](https://a160lkn.github.io/kvalimetr/) |
 | [TaskFlow](https://github.com/A160LKN/TaskFlow) | Vanilla JS task tracker built as a test target, with `data-testid` hooks. [Demo](https://a160lkn.github.io/TaskFlow/) |
 | [sql-trainer](https://github.com/A160LKN/sql-trainer) | 15 SQL exercises for testers with automatic checking. |
