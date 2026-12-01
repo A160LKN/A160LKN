@@ -42,7 +42,7 @@ Astana, Kazakhstan.
 
 | Project | Summary |
 | --- | --- |
-| [FinFlow](https://github.com/A160LKN/FinFlow) | Offline-first personal finance PWA in plain JavaScript: budgets, SVG charts, CSV import/export, full test documentation. [Demo](https://a160lkn.github.io/FinFlow/) |
+| kanFlow | Local-first personal finance PWA: accounts, budgets, savings goals and analytics; works offline, optional cross-device sync; Russian, Kazakh and English. 87 unit and 34 E2E tests, WCAG 2.2 AA checks with axe. Code is private. |
 | [kvalimetr](https://github.com/A160LKN/kvalimetr) | Single-file exam trainer: 700+ questions, part of them generated deterministically from algorithms and SQL logic; question-bank validation in CI. [Demo](https://a160lkn.github.io/kvalimetr/) |
 | [TaskFlow](https://github.com/A160LKN/TaskFlow) | Vanilla JS task tracker built as a test target, with `data-testid` hooks. [Demo](https://a160lkn.github.io/TaskFlow/) |
 | [sql-trainer](https://github.com/A160LKN/sql-trainer) | 15 SQL exercises for testers with automatic checking. |
