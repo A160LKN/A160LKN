@@ -51,7 +51,11 @@ Astana, Kazakhstan.
 ## Toolbox
 
 **Testing** pytest · Playwright · Selenium · Appium · Vitest · Testify · JUnit 5 · k6 · Postman · Allure · JSON Schema
+
 **Quality & security** CodeQL · OWASP ZAP · axe · Lighthouse · Dependabot · pip-audit · npm audit · govulncheck
+
 **Backend** Python · FastAPI · Node.js · Go · PostgreSQL · Kafka · gRPC · Docker · Kubernetes · Prometheus
+
 **Frontend** TypeScript · React · Vite · Phaser · HTML/CSS
+
 **Process** Jira · Confluence · Git · GitHub Actions · Linux
