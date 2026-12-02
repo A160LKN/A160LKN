@@ -22,7 +22,7 @@ I build and test web, mobile and backend applications: every project ships with 
 
 | Project | Summary | Stack |
 | --- | --- | --- |
-| [**kanFlow**](https://kanflow-app.vercel.app) | Personal finance app (PWA): accounts and transfers, transaction history, budgets, savings goals, analytics with recommendations and a monthly report by email; sync across devices, owner-only sign-in. Code is private. | React · TypeScript · Supabase · Vercel |
+| [**kanFlow**](https://kanflow-app.vercel.app) | Personal finance app (PWA): accounts and transfers, transaction history, analytics with recommendations and a monthly report by email; sync across devices, sign-up with a separate account for every user. Code is private. | React · TypeScript · Supabase · Vercel |
 | [**kan**](https://kan-self.vercel.app) | English learning in Russian and Kazakh as a game: levels A1–B2, 8 exercise types, IELTS preparation, a teacher dashboard; my diploma project rebuilt from scratch. Code is private. | FastAPI · React · TypeScript · PostgreSQL |
 | [**aqsha**](https://github.com/A160LKN/aqsha) | Payment microservices that apply a transfer exactly once — under duplicate events, crashes and concurrent requests. Outbox, DLQ, chaos test, k6 over gRPC. | Go · gRPC · Kafka · PostgreSQL · Kubernetes |
 | [**birge**](https://github.com/A160LKN/birge) | Real-time team board: WebSocket, LISTEN/NOTIFY fan-out, a job queue on `FOR UPDATE SKIP LOCKED`, optimistic locking; E2E in two browsers at once. [Live demo](https://birge-seven.vercel.app) | FastAPI · PostgreSQL · React · TypeScript |
