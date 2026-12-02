@@ -22,7 +22,7 @@
 
 | Проект | Описание | Стек |
 | --- | --- | --- |
-| [**kanFlow**](https://kanflow-app.vercel.app) | Личный учёт финансов (PWA): счета и переводы, история операций, аналитика с рекомендациями и ежемесячный отчёт на почту; синхронизация между устройствами, регистрация с отдельной учётной записью для каждого пользователя. Код закрыт. | React · TypeScript · Supabase · Vercel |
+| [**kanFlow**](https://kanflow-app.vercel.app) | Личный учёт финансов (PWA): счета и переводы, история операций, аналитика с рекомендациями; синхронизация между устройствами, вход по учётной записи. Код закрыт. | React · TypeScript · Supabase · Vercel |
 | [**kan**](https://kan-self.vercel.app) | Изучение английского на русском и казахском в виде игры: уровни A1–B2, 8 видов заданий, подготовка к IELTS, кабинет учителя; дипломный проект, пересобранный заново. Код закрыт. | FastAPI · React · TypeScript · PostgreSQL |
 | [**aqsha**](https://github.com/A160LKN/aqsha) | Платёжные микросервисы, которые проводят перевод ровно один раз — при дублях событий, падениях и одновременных запросах. Outbox, DLQ, хаос-тест, k6 по gRPC. | Go · gRPC · Kafka · PostgreSQL · Kubernetes |
 | [**birge**](https://github.com/A160LKN/birge) | Доска задач в реальном времени: WebSocket, рассылка через LISTEN/NOTIFY, очередь на `FOR UPDATE SKIP LOCKED`, оптимистическая блокировка; E2E сразу в двух браузерах. [Демо](https://birge-seven.vercel.app) | FastAPI · PostgreSQL · React · TypeScript |
