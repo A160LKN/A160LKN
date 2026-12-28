@@ -18,11 +18,11 @@ I build and test web, mobile and backend applications. The projects come with au
 | [**kan**](https://kan-self.vercel.app) | Web app | English learning in Russian and Kazakh as a game: levels A1–B2, IELTS preparation, a teacher dashboard. My diploma project, rebuilt. Code is private. | FastAPI · PostgreSQL · React · TypeScript |
 | [**kanFlow**](https://kanflow-app.vercel.app) | Web app | Personal platform (PWA): income and expense tracking and a to-do list, synced across devices. Code is private. | React · TypeScript · Supabase |
 | [**kassa-api**](https://github.com/A160LKN/kassa-api) | API | Ticket sales: a seat cannot be sold twice, a repeated request does not create a second order, payment webhooks are signed. [Docs](https://kassa-api-419n.onrender.com/docs) | Node.js · Fastify · Drizzle · PostgreSQL |
-| [**kvalimetr**](https://github.com/A160LKN/kvalimetr) | Web app | Single-file exam trainer: 700+ questions with explanations, the question bank is validated in CI. [Open](https://a160lkn.github.io/kvalimetr/) | JavaScript · HTML · CSS |
-| [**saucedemo-autotests-java**](https://github.com/A160LKN/saucedemo-autotests-java) · [**saucedemo-autotests-python**](https://github.com/A160LKN/saucedemo-autotests-python) | Tests | One UI test suite for a demo store in two languages, to compare the approaches. | Java · JUnit 5 · Python · pytest · Selenium |
+| [**kvalimetr**](https://github.com/A160LKN/kvalimetr) | Web app | Exam trainer with no server or sign-up: 700+ questions with explanations, the question bank is validated in CI. [Open](https://a160lkn.github.io/kvalimetr/) | JavaScript · HTML · CSS |
+| [**saucedemo-autotests**](https://github.com/A160LKN/saucedemo-autotests) | Tests | One UI test suite for a demo store in two languages, to compare the approaches. | Java · JUnit 5 · Python · pytest · Selenium |
 | [**shop-api**](https://github.com/A160LKN/shop-api) · [**shop-web**](https://github.com/A160LKN/shop-web) | Web app | Online store with an admin panel: no overselling, and the API–client contract is checked in CI. [Demo](https://shop-web-azure.vercel.app) | FastAPI · PostgreSQL · React · k6 |
 | [**sql-trainer**](https://github.com/A160LKN/sql-trainer) | Trainer | 15 SQL exercises for testers with automatic checking. | SQL · SQLite · Python |
-| [**TaskFlow**](https://github.com/A160LKN/TaskFlow) · [**taskflow-autotests**](https://github.com/A160LKN/taskflow-autotests) | App and tests | A vanilla JavaScript task tracker and its Page Object UI tests. [Allure report](https://a160lkn.github.io/taskflow-autotests/) | JavaScript · Python · Selenium · pytest |
+| [**TaskFlow**](https://github.com/A160LKN/TaskFlow) | App and tests | A vanilla JavaScript task tracker and its Page Object UI tests: the site is published only when they pass. [Open](https://a160lkn.github.io/TaskFlow/) · [Allure report](https://a160lkn.github.io/TaskFlow/report/) | JavaScript · Python · Selenium · pytest |
 
 ## Skills
 

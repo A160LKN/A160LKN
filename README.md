@@ -18,11 +18,11 @@
 | [**kan**](https://kan-self.vercel.app) | Веб-приложение | Английский на русском и казахском в виде игры: уровни A1–B2, подготовка к IELTS, кабинет учителя. Дипломный проект, созданный заново. Код закрыт. | FastAPI · PostgreSQL · React · TypeScript |
 | [**kanFlow**](https://kanflow-app.vercel.app) | Веб-приложение | Личная платформа (PWA): учёт доходов и расходов и список дел с синхронизацией между устройствами. Код закрыт. | React · TypeScript · Supabase |
 | [**kassa-api**](https://github.com/A160LKN/kassa-api) | API | Продажа билетов: одно место нельзя продать дважды, повтор запроса не создаёт второй заказ, вебхуки оплаты подписаны. [Документация](https://kassa-api-419n.onrender.com/docs) | Node.js · Fastify · Drizzle · PostgreSQL |
-| [**kvalimetr**](https://github.com/A160LKN/kvalimetr) | Веб-приложение | Тренажёр экзаменов в одном файле: более 700 вопросов с разбором ошибок, база проверяется в CI. [Открыть](https://a160lkn.github.io/kvalimetr/) | JavaScript · HTML · CSS |
-| [**saucedemo-autotests-java**](https://github.com/A160LKN/saucedemo-autotests-java) · [**saucedemo-autotests-python**](https://github.com/A160LKN/saucedemo-autotests-python) | Тесты | Один набор UI-тестов демо-магазина на двух языках для сравнения подходов. | Java · JUnit 5 · Python · pytest · Selenium |
+| [**kvalimetr**](https://github.com/A160LKN/kvalimetr) | Веб-приложение | Тренажёр экзаменов без сервера и регистрации: более 700 вопросов с разбором ошибок, база проверяется в CI. [Открыть](https://a160lkn.github.io/kvalimetr/) | JavaScript · HTML · CSS |
+| [**saucedemo-autotests**](https://github.com/A160LKN/saucedemo-autotests) | Тесты | Один набор UI-тестов демо-магазина на двух языках для сравнения подходов. | Java · JUnit 5 · Python · pytest · Selenium |
 | [**shop-api**](https://github.com/A160LKN/shop-api) · [**shop-web**](https://github.com/A160LKN/shop-web) | Веб-приложение | Интернет-магазин с админкой: защита от продажи сверх остатка, контракт API и клиента сверяется в CI. [Демо](https://shop-web-azure.vercel.app) | FastAPI · PostgreSQL · React · k6 |
 | [**sql-trainer**](https://github.com/A160LKN/sql-trainer) | Тренажёр | 15 задач по SQL для тестировщиков с автоматической проверкой решений. | SQL · SQLite · Python |
-| [**TaskFlow**](https://github.com/A160LKN/TaskFlow) · [**taskflow-autotests**](https://github.com/A160LKN/taskflow-autotests) | Приложение и тесты | Трекер задач на чистом JavaScript и UI-тесты к нему с Page Object. [Отчёт Allure](https://a160lkn.github.io/taskflow-autotests/) | JavaScript · Python · Selenium · pytest |
+| [**TaskFlow**](https://github.com/A160LKN/TaskFlow) | Приложение и тесты | Трекер задач на чистом JavaScript и UI-тесты к нему с Page Object: сайт публикуется, только если они прошли. [Открыть](https://a160lkn.github.io/TaskFlow/) · [отчёт Allure](https://a160lkn.github.io/TaskFlow/report/) | JavaScript · Python · Selenium · pytest |
 
 ## Компетенции
 
