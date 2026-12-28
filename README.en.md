@@ -19,7 +19,7 @@ I build and test web, mobile and backend applications. The projects come with au
 | [**kanFlow**](https://kanflow-app.vercel.app) | Web app | Personal platform (PWA): income and expense tracking and a to-do list, synced across devices. Code is private. | React · TypeScript · Supabase |
 | [**kassa-api**](https://github.com/A160LKN/kassa-api) | API | Ticket sales: a seat cannot be sold twice, a repeated request does not create a second order, payment webhooks are signed. [Docs](https://kassa-api-419n.onrender.com/docs) | Node.js · Fastify · Drizzle · PostgreSQL |
 | [**kvalimetr**](https://github.com/A160LKN/kvalimetr) | Web app | Exam trainer with no server or sign-up: 700+ questions with explanations, the question bank is validated in CI. [Open](https://a160lkn.github.io/kvalimetr/) | JavaScript · HTML · CSS |
-| [**saucedemo-autotests**](https://github.com/A160LKN/saucedemo-autotests) | Tests | One UI test suite for a demo store in two languages, to compare the approaches. | Java · JUnit 5 · Python · pytest · Selenium |
+| [**saucedemo-autotests**](https://github.com/A160LKN/saucedemo-autotests) | Tests | One UI test suite for a demo store in two languages, to compare the approaches. | Java · JUnit · Python · pytest · Selenium |
 | [**shop-api**](https://github.com/A160LKN/shop-api) · [**shop-web**](https://github.com/A160LKN/shop-web) | Web app | Online store with an admin panel: no overselling, and the API–client contract is checked in CI. [Demo](https://shop-web-azure.vercel.app) | FastAPI · PostgreSQL · React · k6 |
 | [**sql-trainer**](https://github.com/A160LKN/sql-trainer) | Trainer | 15 SQL exercises for testers with automatic checking. | SQL · SQLite · Python |
 | [**TaskFlow**](https://github.com/A160LKN/TaskFlow) | App and tests | A vanilla JavaScript task tracker and its Page Object UI tests: the site is published only when they pass. [Open](https://a160lkn.github.io/TaskFlow/) · [Allure report](https://a160lkn.github.io/TaskFlow/report/) | JavaScript · Python · Selenium · pytest |
@@ -28,7 +28,7 @@ I build and test web, mobile and backend applications. The projects come with au
 
 | Area | What I do | Tools |
 | --- | --- | --- |
-| **Test automation** | UI, API, contract and load tests with reports in CI | Playwright · Selenium · pytest · JUnit 5 · Vitest · Postman · k6 · Allure |
+| **Test automation** | UI, API, contract and load tests with reports in CI | Playwright · Selenium · pytest · JUnit · Vitest · Postman · k6 · Allure |
 | **Mobile testing** | Android on an emulator in CI: network failures, process death, accessibility | Appium · Maestro |
 | **Backend and data** | APIs, transactions, concurrent requests, queues, data defect checks | Python · FastAPI · Node.js · Fastify · Go · PostgreSQL · Kafka · gRPC |
 | **Web and mobile development** | Single-page apps, PWAs, an Android client | TypeScript · React · Vite · Tailwind CSS · Kotlin · Jetpack Compose |
