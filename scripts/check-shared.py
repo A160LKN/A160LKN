@@ -19,6 +19,8 @@ import difflib
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -63,8 +65,16 @@ def fetch(spec: str, local: Path | None) -> str:
         return (local / repo / path).read_text(encoding="utf-8")
     url = f"https://raw.githubusercontent.com/{OWNER}/{repo}/main/{path}"
     request = urllib.request.Request(url, headers={"User-Agent": "shared-code-check"})
-    with urllib.request.urlopen(request, timeout=30) as response:  # noqa: S310 — адрес собран из констант
-        return response.read().decode("utf-8")
+    for pause in (2, 5, 10, None):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:  # noqa: S310 — адрес собран из констант
+                return response.read().decode("utf-8")
+        except urllib.error.URLError as exc:
+            # Сбой GitHub (5xx, обрыв сети) — не расхождение копий: повторить. 404 и другие ответы — сразу наружу
+            if pause is None or (isinstance(exc, urllib.error.HTTPError) and exc.code < 500):
+                raise
+            time.sleep(pause)
+    raise AssertionError("недостижимо")
 
 
 def python_view(source: str, symbols: list[str] | None) -> list[str]:
