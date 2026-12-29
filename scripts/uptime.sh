@@ -6,10 +6,8 @@ set -uo pipefail
 
 CHECKS=(
   "Shop API — каталог из базы|https://shop-api-yka7.onrender.com/products?limit=1|\"items\""
-  "Бірге API|https://birge-api-j4n8.onrender.com/health|\"ok\""
   "Касса API — афиша из базы|https://kassa-api-419n.onrender.com/events|\"items\""
   "Дүкен — сайт магазина|https://shop-web-azure.vercel.app/|<div id=\"root\">"
-  "Бірге — сайт доски|https://birge-seven.vercel.app/|<div id=\"root\">"
   "kan API|https://kan-api.onrender.com/health|\"ok\""
   "kan — сайт игры|https://kan-self.vercel.app/|<div id=\"root\">"
 )

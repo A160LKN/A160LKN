@@ -12,7 +12,6 @@
 | [**ai-eval-kit**](https://github.com/A160LKN/ai-eval-kit) | Тесты | Проверяет ответы ассистента маркетплейса: выдуманные цены, prompt injection, неполные данные. Сравнивает версии и не пропускает релиз с ошибками. | Python · pytest |
 | [**aqsha**](https://github.com/A160LKN/aqsha) | Сервис | Платёжные микросервисы: перевод проходит ровно один раз даже при дублях событий, падениях и одновременных запросах. | Go · gRPC · Kafka · PostgreSQL · Kubernetes |
 | [**ashen-lantern**](https://github.com/A160LKN/ashen-lantern) | Игра | Браузерная action-RPG с полным циклом QA: тест-план, тест-кейсы, баг-репорты, E2E в Chromium и Firefox. [Играть](https://a160lkn.github.io/ashen-lantern/) | TypeScript · Phaser · Playwright |
-| [**birge**](https://github.com/A160LKN/birge) | Веб-приложение | Командная доска задач в реальном времени: изменения сразу видны всем, одновременные правки не теряются. [Демо](https://birge-seven.vercel.app) | FastAPI · PostgreSQL · WebSocket · React |
 | [**booker-api-tests**](https://github.com/A160LKN/booker-api-tests) | Тесты | Автотесты REST API бронирования: CRUD, авторизация, контракты ответов. [Отчёт Allure](https://a160lkn.github.io/booker-api-tests/) | Python · pytest · Pydantic · Postman |
 | [**duken-mobile**](https://github.com/A160LKN/duken-mobile) | Android | Клиент магазина shop-api и мобильные тесты к нему: поворот экрана, гибель процесса, обрыв сети во время оплаты, TalkBack. | Kotlin · Jetpack Compose · Appium · Maestro |
 | [**kan**](https://kan-self.vercel.app) | Веб-приложение | Английский на русском и казахском в виде игры: уровни A1–B2, подготовка к IELTS, кабинет учителя. Дипломный проект, созданный заново. Код закрыт. | FastAPI · PostgreSQL · React · TypeScript |
@@ -22,7 +21,6 @@
 | [**saucedemo-autotests**](https://github.com/A160LKN/saucedemo-autotests) | Тесты | Один набор UI-тестов демо-магазина на двух языках для сравнения подходов. | Java · JUnit · Python · pytest · Selenium |
 | [**shop-api**](https://github.com/A160LKN/shop-api) · [**shop-web**](https://github.com/A160LKN/shop-web) | Веб-приложение | Интернет-магазин с админкой: защита от продажи сверх остатка, контракт API и клиента сверяется в CI. [Демо](https://shop-web-azure.vercel.app) | FastAPI · PostgreSQL · React · k6 |
 | [**sql-trainer**](https://github.com/A160LKN/sql-trainer) | Тренажёр | 15 задач по SQL для тестировщиков с автоматической проверкой решений. | SQL · SQLite · Python |
-| [**TaskFlow**](https://github.com/A160LKN/TaskFlow) | Приложение и тесты | Трекер задач на чистом JavaScript и UI-тесты к нему с Page Object: сайт публикуется, только если они прошли. [Открыть](https://a160lkn.github.io/TaskFlow/) · [отчёт Allure](https://a160lkn.github.io/TaskFlow/report/) | JavaScript · Python · Selenium · pytest |
 
 ## Компетенции
 
